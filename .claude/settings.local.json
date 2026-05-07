@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(docker version --format \"{{.Server.Os}}/{{.Server.Arch}}\" 2>&1)",
+      "PowerShell(docker info --format \"{{.Architecture}}\" 2>&1)"
+    ]
+  }
+}
